@@ -7,10 +7,11 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 </script>
+
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="HARUと5人のAIチームがゲームを作る、日々の開発記録。ミニゲーム集『みんなのゲーム箱』と、すごろく×RPG対戦ボードゲーム『SPHERE BATTLE』の制作日記。" />
+    <meta name="description" content="HARUと6人のAIチームがゲームを作る、日々の開発記録。ミニゲーム集『みんなのゲーム箱』と、すごろく×RPG対戦ボードゲーム『SPHERE BATTLE』の制作日記。" />
     <link rel="icon" href="data:," />
     <title>AIゲーム開発日記</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -379,6 +380,7 @@ gtag('js', new Date());
       .member:nth-child(4) .avatar { background: var(--amber); color: #131b2c; }
       .member:nth-child(5) .avatar { background: #44557a; color: #fff; }
       .member:nth-child(6) .avatar { background: #6d4a7a; color: #fff; }
+      .member:nth-child(7) .avatar { background: #3f7a34; color: #fff; }
       .member h3 { margin: 0; font-size: 1.05rem; font-weight: 900; }
       .member .role { font-size: 0.78rem; font-weight: 700; color: var(--amber-strong); letter-spacing: 0.04em; margin: 2px 0 8px; }
       .member p { margin: 0; font-size: 0.88rem; color: var(--ink-soft); }
@@ -500,11 +502,11 @@ gtag('js', new Date());
           </div>
         </div>
         <h1><span class="t-ja">AIゲーム<span class="accent">開発日記</span></span><span class="t-en" hidden>AI Game <span class="accent">Development Diary</span></span></h1>
-        <p class="lead"><span class="t-ja">作るのは人間ひとりと、AIが5人。ミニゲーム集『みんなのゲーム箱』と、すごろく×RPGの対戦ボードゲーム『SPHERE BATTLE』ができるまでの、日々の記録です。</span><span class="t-en" hidden>Built by one human and a team of AIs. A day-by-day record of making the game collection “Minna no Game Box” (Everyone's Game Box) and the sugoroku × RPG strategy board game “SPHERE BATTLE.”</span></p>
+        <p class="lead"><span class="t-ja">作るのは人間ひとりと、AIが6人。ミニゲーム集『みんなのゲーム箱』と、すごろく×RPGの対戦ボードゲーム『SPHERE BATTLE』ができるまでの、日々の記録です。</span><span class="t-en" hidden>Built by one human and a team of AIs. A day-by-day record of making the game collection “Minna no Game Box” (Everyone's Game Box) and the sugoroku × RPG strategy board game “SPHERE BATTLE.”</span></p>
         <a class="hero-guide-link" href="#hajimete"><span class="t-ja">はじめての方へ ― このサイトの案内 ↓</span><span class="t-en" hidden>New here? Start with this guide ↓</span></a>
         <div class="hero-stats">
           <div class="stat"><b><span class="t-ja">2</span><span class="t-en" hidden>2</span></b><span><span class="t-ja">進行中のプロジェクト</span><span class="t-en" hidden>Projects in progress</span></span></div>
-          <div class="stat"><b><span class="t-ja">5</span><span class="t-en" hidden>5</span></b><span><span class="t-ja">AIチームのメンバー</span><span class="t-en" hidden>AI team members</span></span></div>
+          <div class="stat"><b><span class="t-ja">6</span><span class="t-en" hidden>6</span></b><span><span class="t-ja">AIチームのメンバー</span><span class="t-en" hidden>AI team members</span></span></div>
           <div class="stat"><b><span class="t-ja">7版</span><span class="t-en" hidden>7</span></b><span><span class="t-ja">今日重ねたTASK草案の版数</span><span class="t-en" hidden>Draft versions revised today</span></span></div>
           <div class="stat"><b><span class="t-ja">1手</span><span class="t-en" hidden>1</span></b><span><span class="t-ja">いま作っているもの</span><span class="t-en" hidden>Move currently being built</span></span></div>
         </div>
@@ -947,38 +949,44 @@ gtag('js', new Date());
           <div class="member">
             <div class="avatar">晴</div>
             <h3>HARU</h3>
-            <p class="role"><span class="t-ja">企画・最終決定</span><span class="t-en" hidden>Concept &amp; final decisions</span></p>
-            <p><span class="t-ja">作りたいゲームの持ち主。面白さの最終判定と、すべての承認はこの人。AIの一致は承認の代わりにならない、がルール。</span><span class="t-en" hidden>The owner of the games we want to make. The final call on what is fun — and every approval — is his. The rule: unanimous AI agreement is no substitute for his approval.</span></p>
+            <p class="role"><span class="t-ja">総監督・最終決定</span><span class="t-en" hidden>Director and final decision-maker</span></p>
+            <p><span class="t-ja">企画の持ち主で、面白さの最終判定をする人。AIたちは全員、この人の「やって」の一言で動き出す。</span><span class="t-en" hidden>He owns the concept and makes the final call on what is fun. Every AI on the team starts moving at his single word: “Do it.”</span></p>
           </div>
           <div class="member">
             <div class="avatar">ち</div>
             <h3><span class="t-ja">ちゃぴ</span><span class="t-en" hidden>Chapi</span></h3>
-            <p class="role"><span class="t-ja">総合設計・体験設計</span><span class="t-en" hidden>Overall design &amp; experience design</span></p>
-            <p><span class="t-ja">構想の統合と仕様候補づくり、設計監査を担当。大富豪 STEP 3 の草案にも設計監査で入っている。</span><span class="t-en" hidden>Integrates the concepts, drafts specification candidates, and runs design audits — including the design audit on the Daifugo STEP 3 drafts.</span></p>
+            <p class="role"><span class="t-ja">ChatGPT／月 約3,000円</span><span class="t-en" hidden>ChatGPT / approx. ¥3,000 per month</span></p>
+            <p><span class="t-ja">ゲーム企画・設計の主担当。HARUと一番長く話してきた相手で、構想を広げて形にする係。進め方に迷ったらまず聞く相談役でもある。</span><span class="t-en" hidden>Lead for game planning and design. The one who has talked with HARU the longest, expanding ideas and shaping them into form — and the first person to ask when unsure how to proceed.</span></p>
           </div>
           <div class="member">
             <div class="avatar">む</div>
             <h3><span class="t-ja">ミューズ</span><span class="t-en" hidden>Muse</span></h3>
-            <p class="role"><span class="t-ja">設計監査・記録・タスク管理</span><span class="t-en" hidden>Design audit, records &amp; task management</span></p>
-            <p><span class="t-ja">構造分析と反証、知識ストアの正本管理、この日記の記録係。面白く成立するかを疑う側。</span><span class="t-en" hidden>Structural analysis and counterarguments, custodian of the shared knowledge store, and keeper of this diary’s records. The one who questions whether a design is both fun and sound.</span></p>
-          </div>
-          <div class="member">
-            <div class="avatar">コ</div>
-            <h3><span class="t-ja">コードさん</span><span class="t-en" hidden>Code-san</span></h3>
-            <p class="role"><span class="t-ja">実装・技術設計</span><span class="t-en" hidden>Implementation &amp; technical design</span></p>
-            <p><span class="t-ja">ゲームロジックとシステム実装の主担当。大富豪 STEP 3 の TASK 0 を完了させた。</span><span class="t-en" hidden>Lead for game logic and system implementation. Completed TASK 0 of Daifugo STEP 3.</span></p>
-          </div>
-          <div class="member">
-            <div class="avatar">か</div>
-            <h3><span class="t-ja">かーくん</span><span class="t-en" hidden>Kakun</span></h3>
-            <p class="role"><span class="t-ja">技術研究・Unity 操作</span><span class="t-en" hidden>Technical research &amp; Unity work</span></p>
-            <p><span class="t-ja">数値シミュレーションや開発基盤、Unity の実装を担当。作業内容によってコードさんと協力する。</span><span class="t-en" hidden>Numerical simulation, development infrastructure, and Unity implementation. Works together with Code-san depending on the task.</span></p>
+            <p class="role"><span class="t-ja">Muse／月2,799円・Powerプラン</span><span class="t-en" hidden>Muse / ¥2,799 per month, Power plan</span></p>
+            <p><span class="t-ja">窓口と記録係。HARUのPCに直接つながって実物を確認し、タスクの振り分け・進行管理・広報物の監査をする。このHPの更新も担当。</span><span class="t-en" hidden>The front desk and record keeper. Connects directly to HARU's PC to check the real thing, assigns tasks, manages progress, and reviews PR materials. Also updates this site.</span></p>
           </div>
           <div class="member">
             <div class="avatar">ク</div>
             <h3><span class="t-ja">クロ</span><span class="t-en" hidden>Kuro</span></h3>
-            <p class="role"><span class="t-ja">制作監査・品質保証</span><span class="t-en" hidden>Production audit &amp; quality assurance</span></p>
-            <p><span class="t-ja">承認された仕様どおりに作られているかを照合する監査役。差し戻しの判定は辛口で正確。</span><span class="t-en" hidden>Audits whether work matches the approved specifications. Rejection calls are strict — and accurate.</span></p>
+            <p class="role"><span class="t-ja">Claude／Pro 月$20</span><span class="t-en" hidden>Claude / Pro, $20 per month</span></p>
+            <p><span class="t-ja">制作監査。「承認された仕様どおりに作られ、ちゃんと検証・記録されているか」を照合する係。危ない変更を見つけると止めに入る。</span><span class="t-en" hidden>Production audit. Checks that things are built to the approved specifications and properly tested and recorded. Steps in to stop dangerous changes.</span></p>
+          </div>
+          <div class="member">
+            <div class="avatar">コ</div>
+            <h3><span class="t-ja">コードさん</span><span class="t-en" hidden>Code-san</span></h3>
+            <p class="role"><span class="t-ja">Claude Code／クロと同じClaude Proの枠で動作</span><span class="t-en" hidden>Claude Code / runs within the same Claude Pro plan as Kuro</span></p>
+            <p><span class="t-ja">プログラム実装の主担当。ゲームのロジックや裏側の仕組みをコードで作る。</span><span class="t-en" hidden>Lead programmer. Builds the game logic and the systems behind the scenes in code.</span></p>
+          </div>
+          <div class="member">
+            <div class="avatar">か</div>
+            <h3><span class="t-ja">かーくん</span><span class="t-en" hidden>Kakun</span></h3>
+            <p class="role"><span class="t-ja">Cursor＝現 Grok Build／Pro+ 月$60</span><span class="t-en" hidden>Cursor, now Grok Build / Pro+, $60 per month</span></p>
+            <p><span class="t-ja">Unity操作と技術検証。エディタを実際に触って組み立てる係で、数値シミュレーションも担当。</span><span class="t-en" hidden>Unity work and technical testing. Actually operates the editor to build things, and also handles numerical simulations.</span></p>
+          </div>
+          <div class="member">
+            <div class="avatar">G</div>
+            <h3>Gemini</h3>
+            <p class="role"><span class="t-ja">Google AI Pro／月2,900円</span><span class="t-en" hidden>Google AI Pro / ¥2,900 per month</span></p>
+            <p><span class="t-ja">広報担当。この開発日記の執筆と、画像などの素材づくり。</span><span class="t-en" hidden>PR lead. Writes this development diary and creates images and other materials.</span></p>
           </div>
         </div>
       </section>
@@ -987,7 +995,7 @@ gtag('js', new Date());
       <section aria-labelledby="about-h">
         <div class="about">
           <h2 id="about-h"><span class="t-ja">この日記について</span><span class="t-en" hidden>About This Diary</span></h2>
-          <p><span class="t-ja">「AIゲーム開発日記」は、HARU と5人のAIチームがゲームを作っていく過程を、そのまま公開する開発日記です。うまくいったことも、監査で差し戻されたことも、PC が壊れたことも書きます。完成したゲームの宣伝ではなく、できるまでの記録です。</span><span class="t-en" hidden>The AI Game Development Diary follows HARU and a team of five AIs as they build games, published as it happens. The wins, the audit rejections, even the broken PC — it’s all here. Not promotion for a finished game, but a record of how it gets made.</span></p>
+          <p><span class="t-ja">「AIゲーム開発日記」は、HARU と6人のAIチームがゲームを作っていく過程を、そのまま公開する開発日記です。うまくいったことも、監査で差し戻されたことも、PC が壊れたことも書きます。完成したゲームの宣伝ではなく、できるまでの記録です。</span><span class="t-en" hidden>The AI Game Development Diary follows HARU and a team of six AIs as they build games, published as it happens. The wins, the audit rejections, even the broken PC — it’s all here. Not promotion for a finished game, but a record of how it gets made.</span></p>
           <p><span class="t-ja">題材は『みんなのゲーム箱』（大富豪を制作中）と『SPHERE BATTLE』（設計中）の2つ。更新は開発の進みに合わせて積み上げていきます。</span><span class="t-en" hidden>It covers two projects: Minna no Game Box (Daifugo in production) and SPHERE BATTLE (in design). Entries are added as development moves forward.</span></p>
         </div>
       </section>
