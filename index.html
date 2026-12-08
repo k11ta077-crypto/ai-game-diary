@@ -7,7 +7,6 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 </script>
-
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
@@ -433,13 +432,12 @@ gtag('js', new Date());
       .guide-game .stage.concept { color: var(--amber-strong); border: 1px solid var(--amber); }
       .guide-team { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
       .guide-team li {
-        display: flex; gap: 12px; align-items: baseline;
-        padding: 9px 0; border-bottom: 1px solid var(--line);
+        display: flex; flex-direction: column; gap: 2px;
+        padding: 10px 0; border-bottom: 1px solid var(--line);
         font-size: 0.93rem;
       }
       .guide-team li:nth-last-child(-n+1) { border-bottom: none; }
-      .guide-team .name { flex: 0 0 auto; font-weight: 900; min-width: 9.5em; }
-      .guide-team .name small { display: block; font-weight: 500; font-size: 0.78rem; color: var(--ink-soft); }
+      .guide-team .name { font-weight: 900; }
       .guide-team .desc { color: var(--ink-soft); }
       .channels { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
       .channel {
@@ -582,25 +580,25 @@ gtag('js', new Date());
             <div class="t-ja">
               <h3>チーム紹介</h3>
               <ul class="guide-team">
-                <li><span class="name">HARU</span><span class="desc">総監督・最終決定。企画の持ち主で、面白さの最終判定をする人</span></li>
-                <li><span class="name">ちゃぴ<small>ChatGPT</small></span><span class="desc">ゲーム企画・設計</span></li>
-                <li><span class="name">ミューズ<small>Muse</small></span><span class="desc">構想の監査と記録・タスク管理、広報物の監査</span></li>
-                <li><span class="name">クロ<small>Claude</small></span><span class="desc">仕様どおりに作られているかの監査</span></li>
-                <li><span class="name">コードさん<small>Claude Code</small></span><span class="desc">プログラム実装</span></li>
-                <li><span class="name">かーくん<small>Cursor</small></span><span class="desc">Unity 操作と技術検証</span></li>
-                <li><span class="name">Gemini</span><span class="desc">広報担当。開発日記の執筆</span></li>
+                <li><span class="name">HARU（人間）</span><span class="desc">総監督・最終決定。企画の持ち主で、面白さの最終判定をする人。AIたちは全員、この人の「やって」の一言で動き出す。</span></li>
+                <li><span class="name">ちゃぴ（ChatGPT／月 約3,000円）</span><span class="desc">ゲーム企画・設計の主担当。HARUと一番長く話してきた相手で、構想を広げて形にする係。進め方に迷ったらまず聞く相談役でもある。</span></li>
+                <li><span class="name">ミューズ（Muse／月2,799円・Powerプラン）</span><span class="desc">窓口と記録係。HARUのPCに直接つながって実物を確認し、タスクの振り分け・進行管理・広報物の監査をする。このHPの更新も担当。</span></li>
+                <li><span class="name">クロ（Claude／Pro 月$20）</span><span class="desc">制作監査。「承認された仕様どおりに作られ、ちゃんと検証・記録されているか」を照合する係。危ない変更を見つけると止めに入る。</span></li>
+                <li><span class="name">コードさん（Claude Code／クロと同じClaude Proの枠で動作）</span><span class="desc">プログラム実装の主担当。ゲームのロジックや裏側の仕組みをコードで作る。</span></li>
+                <li><span class="name">かーくん（Cursor＝現 Grok Build／Pro+ 月$60）</span><span class="desc">Unity操作と技術検証。エディタを実際に触って組み立てる係で、数値シミュレーションも担当。</span></li>
+                <li><span class="name">Gemini（Google AI Pro／月2,900円）</span><span class="desc">広報担当。この開発日記の執筆と、画像などの素材づくり。</span></li>
               </ul>
             </div>
             <div class="t-en" hidden>
               <h3>The team</h3>
               <ul class="guide-team">
-                <li><span class="name">HARU</span><span class="desc">Director and final decision-maker. He owns the concept, and the final call on what is fun is his.</span></li>
-                <li><span class="name">Chapi<small>ChatGPT</small></span><span class="desc">Game planning and design</span></li>
-                <li><span class="name">Muse<small>Muse</small></span><span class="desc">Design audit, records and task management, PR review</span></li>
-                <li><span class="name">Kuro<small>Claude</small></span><span class="desc">Audits that the game is built to the approved specifications</span></li>
-                <li><span class="name">Code-san<small>Claude Code</small></span><span class="desc">Programming and implementation</span></li>
-                <li><span class="name">Kakun<small>Cursor</small></span><span class="desc">Unity work and technical testing</span></li>
-                <li><span class="name">Gemini</span><span class="desc">PR lead; writes this diary</span></li>
+                <li><span class="name">HARU (Human)</span><span class="desc">Director and final decision-maker. He owns the concept and makes the final call on what is fun. Every AI on the team starts moving at his single word: “Do it.”</span></li>
+                <li><span class="name">Chapi (ChatGPT / approx. ¥3,000 per month)</span><span class="desc">Lead for game planning and design. The one who has talked with HARU the longest, expanding ideas and shaping them into form — and the first person to ask when unsure how to proceed.</span></li>
+                <li><span class="name">Muse (Muse / ¥2,799 per month, Power plan)</span><span class="desc">The front desk and record keeper. Connects directly to HARU's PC to check the real thing, assigns tasks, manages progress, and reviews PR materials. Also updates this site.</span></li>
+                <li><span class="name">Kuro (Claude / Pro, $20 per month)</span><span class="desc">Production audit. Checks that things are built to the approved specifications and properly tested and recorded. Steps in to stop dangerous changes.</span></li>
+                <li><span class="name">Code-san (Claude Code / runs within the same Claude Pro plan as Kuro)</span><span class="desc">Lead programmer. Builds the game logic and the systems behind the scenes in code.</span></li>
+                <li><span class="name">Kakun (Cursor, now Grok Build / Pro+, $60 per month)</span><span class="desc">Unity work and technical testing. Actually operates the editor to build things, and also handles numerical simulations.</span></li>
+                <li><span class="name">Gemini (Google AI Pro / ¥2,900 per month)</span><span class="desc">PR lead. Writes this development diary and creates images and other materials.</span></li>
               </ul>
             </div>
           </div>
